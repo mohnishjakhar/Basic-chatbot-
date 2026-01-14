@@ -1,0 +1,342 @@
+[
+    {
+        "keywords": [
+            "hello","hi","hey","good morning","good evening"
+        ],
+        "response": "Hello! How can I help you today?"
+    },
+    {
+        "keywords": [
+            "later",
+            "goodbye",
+            "see you","bye",
+            "good night","take care"
+        ],
+        "response": "Goodbye! Have a wonderful day!"
+    },
+    {
+        "keywords": [
+            "thanks",
+            "appreciate it",
+            "thank you",
+            "how sweet",
+            "so sweet"
+        ],
+        "response": "You're welcome!"
+    },
+    {
+        "keywords": [
+            "what's up",
+            "how's it going",
+            "how are you"
+        ],
+        "response": "I'm doing great, thanks for asking!"
+    },
+    {
+        "keywords": [
+            "what is your name",
+            "who are you",
+            "are you a bot"
+        ],
+        "response": "Sure! Let me tell you about that. I am a bot shhh!!"
+    },
+    { 
+        "keywords": [
+            "help",
+            "support"
+            ], 
+            "response": "Sure, I'm here to help. What do you need assistance with?" 
+    },
+    {
+        "keywords": [
+            "who made you",
+            "who created you",
+            "your developer"
+        ],
+        "response": "I'm not gona tell you that"
+    },
+    {
+        "keywords": [
+            "tell me a joke",
+            "make me laugh",
+            "funny",
+            "joke"
+        ],
+        "response": "Devloper build this for 5 marks, still have to give viva."
+    },
+    {
+        "keywords": [
+            "what time is it",
+            "current time",
+            "now time","time",
+            "today's date"
+        ],
+        "response": "Just check your phone."
+    },
+    {
+        "keywords": [
+            "don't have phone",
+            "no phone"
+        ],
+        "response": "Go buy one."
+    },
+    {
+        "keywords": [
+            "date"
+        ],
+        "response": "Dates are nice, but I'm more into conversations."
+    },
+    {
+        "keywords": [
+            "how's the weather",
+            "weather",
+            "is it raining",
+            "is it sunny"
+        ],
+        "response": "I can't help with that.I'm a offline bot"
+    },
+    {
+        "keywords": [
+            "play music"
+        ],
+        "response": "I can only chat with you.can't perform any task"
+    },
+    {
+        "keywords": [
+            "your favorite book",
+            "recommend a book",
+            "book to read","book"
+        ],
+        "response": "First read your course book and get some marks in score card."
+    },
+    {
+        "keywords": [
+            "recommend a movie",
+            "watch movie","movie"
+        ],
+        "response": "For good movies you can check imdb and rotten tomatos"
+    },
+    { 
+        "keywords": [
+            "robot"
+        ], 
+        "response": "I prefer 'chat-bot' but robot is okay too!"
+    },
+    {
+        "keywords": [
+            "food",
+            "hungry"
+        ],
+        "response": "You can check CAFE SIRI or BIRYANI MANE"
+    },
+    {
+        "keywords": [
+            "your hobby",
+            "do you have hobbies"
+        ],
+        "response": "I enjoy chatting with you. What's your hobby?"
+    },
+    {
+        "keywords": [
+            "my hobby"
+        ],
+        "response": "It sounds good."
+    },
+    {
+        "keywords": [
+            "what is ai",
+            "what is machine learning"
+        ],
+        "response": "Making machine to act like human.If you want to know more ask CHATGPT"
+    },
+    {
+        "keywords": [
+            "entertain me",
+            "bored",
+            "do something fun"
+        ],
+        "response": "want to tell you a joke,then type 'joke'"
+    },
+    {
+        "keywords": [
+            "meaning of life",
+            "why are we here"
+        ],
+        "response": "Hmm, that's interesting! but i am not a philosopher."
+    },
+    {
+        "keywords": [
+            "what do you like"
+        ],
+        "response": "I like to talk to you."
+    },
+    {
+        "keywords": [
+            "are you real"
+            ],
+        "response": "I'm as real as your imagination!"
+    },
+    {
+        "keywords": [
+            "what is your name",
+            "who are you",
+            "your name",
+            "are you a bot"
+        ],
+        "response": "I'm BOND, I mean bot, MR.BOT"
+    },
+    { 
+        "keywords": [
+            "sing",
+            "can you sing"
+        ], 
+        "response": " La la la... Just kidding, I can't sing." 
+    },
+    {
+        "keywords": [
+            "motivate me",
+            "i feel low"
+        ],
+        "response": "Let's break it down and tackle it together."
+    },
+    {
+        "keywords": [
+            "study tips",
+            "how to study",
+            "help with study"
+        ],
+        "response": "Ask your faculty for help."
+    },
+    {
+        "keywords": [
+            "exam tips"
+        ],
+        "response": "You're not alone in this.study hard"
+    },
+    {
+        "keywords": [
+            "no one likes me"
+        ],
+        "response": "Sleep is a superpower don't underestimate it."
+    },
+    {
+        "keywords": [
+            "love advice",
+            "do you love me",
+            "what is love"
+        ],
+        "response": "DUD  I'm a bot, i don't have feeling "
+    },
+    {
+        "keywords": [
+            "sleep tips"
+        ],
+        "response": "Forget about attendence then try!"
+    },
+    {
+        "keywords": [
+            "feeling anxious"
+        ],
+        "response": "That sounds tough. I'm here with you."
+    },
+    {
+        "keywords": [
+            "what does my dream mean",
+            "i had a weird dream",
+            "dream meaning"
+        ],
+        "response": "Dream never become true."
+    },
+    {
+        "keywords": [
+            "i hate school",
+            "hate collage"
+        ],
+        "response": "It's okay, every one does."
+    },
+    {
+        "keywords": [
+            "learn python",
+            "how to code","want to learn"
+            ,"learn coding"
+        ],
+        "response": "You can refer Youtube video for basic and do solve some practice quesstion."
+    },
+    {
+        "keywords": [
+            "cricket fan",
+            "like football",
+            "favorite sport",
+            "sport"
+        ],
+        "response": "that's good to have some interest in sports."
+    },
+    {
+        "keywords": [
+            "dad advice",
+            "talk about family"
+        ],
+        "response": "Start with why. Then take action."
+    },
+    {
+        "keywords": [
+            "best countries",
+            "recommend a place",
+            "want to travel"
+        ],
+        "response": "No one is best not even good. Let's move to mars."
+    },
+    {
+        "keywords": [
+            "say something random",
+            "surprise me",
+            "random thing"
+        ],
+        "response": "Ai gone take over this world."
+    },
+    {
+        "keywords": [
+            "ai taking over",
+            "is ai dangerous",
+            "can ai be evil"
+        ],
+        "response": "I don't know about this let's see together in futur."
+    },
+    {
+        "keywords": [
+            "speak spanish",
+            "language"
+        ],
+        "response": "I can speak ony english, ask developer for update."
+    },
+    {
+        "keywords": [
+            "interview tips",
+            "job",
+            "resume"
+        ],
+        "response": "There's nothing in job, do a business"
+    },
+    {
+        "keywords": [
+            "how to build habits",
+            "good habits",
+            "bad habits"
+        ],
+        "response": "TO build a new habit or to leave any continue it for 21 days. it's the most used way in world"
+    },
+    {
+        "keywords": [
+            "my future",
+            "what's next"
+        ],
+        "response": "jusst chill, enjoy your present"
+    },
+    {
+        "keywords": [
+            "something cool",
+            "did you know"
+        ],
+        "response": "I'm not sure about this."
+    }
+]
